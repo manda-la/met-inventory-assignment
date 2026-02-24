@@ -32,5 +32,7 @@
             <img src={artworkData.primaryImage} alt={artworkData.title} style="max-width: 100%;" />
             <div><a href={artworkData.objectURL} target="_blank" style="color: #2563eb;">View on the MET site</a></div>
         </div>
+        {:else}
+        <p>Image not available</p>
     {/if}
 </div>
